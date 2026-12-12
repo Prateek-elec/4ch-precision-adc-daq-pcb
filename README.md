@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PADS layout T300" width="100%"/>
+<img src="docs/banner.png" alt="4-Channel Precision ADC" width="100%"/>
 
-**T300: a 2-layer, 105 × 116 mm PCB layout with 192 parts and 141 nets, placed and routed in Siemens PADS Professional.**
+**4-channel precision ADC data-acquisition board with input calibration. A 2-layer, 105 × 116 mm PCB layout with 192 parts and 141 nets, placed and routed in Siemens PADS Professional.**
 
 ![layers](https://img.shields.io/badge/layers-2-a855f7?style=for-the-badge)
 ![parts](https://img.shields.io/badge/parts-192-3b82f6?style=for-the-badge)
