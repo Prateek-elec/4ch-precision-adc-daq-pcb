@@ -17,6 +17,10 @@
 <img src="docs/screenshots/all.png" alt="PADS Professional screenshot, all layers" width="100%"/>
 <sub>Screenshot from PADS Professional with all layers shown.</sub>
 
+## Overview
+
+This is a **4-channel precision ADC data acquisition (DAQ) board** with **input calibration**, laid out on **2 layers** in **Siemens PADS Professional** (192 parts, 105 × 116 mm, all on the top side). It's a **mixed-signal** design: an **analog front end** feeds a precision ADC, and the layout has to keep digital noise out of the measurement. With no inner planes, it relies on **ground planes on both layers stitched with 351 vias**. It's a good reference for **instrumentation, sensor measurement and test equipment** PCBs.
+
 ## Highlights
 
 - 2-layer board with five copper-pour regions.
@@ -103,6 +107,26 @@ The most-used width is **10 mil**. Both outer layers run mostly vertical. Of the
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## FAQ
+
+<details><summary><b>Can a precision ADC board work on 2 layers?</b></summary>
+
+Yes, if the ground is kept as continuous as possible. Here there are ground areas on both layers tied together with many vias, with analog parts grouped away from the digital ones.
+
+</details>
+
+<details><summary><b>What is input calibration for?</b></summary>
+
+Every analog front end has small offset and gain errors. Calibration measures them so firmware can correct each channel's readings.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **precision ADC PCB** · **data acquisition board layout** · **DAQ PCB design** · **analog front end PCB** · **mixed signal 2 layer PCB** · **PADS Professional layout example**.
+
+**Similar boards:** [16-channel thermocouple logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) · [Pulse acquisition controller](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) · [RS-485 temp & humidity display](https://github.com/Prateek-elec/rs485-temp-humidity-display-pcb)
+
 ## More layouts
 
 <table>
@@ -120,5 +144,7 @@ The board was opened read-only in PADS Professional through its automation inter
 **If this layout helped you, drop a ⭐.**
 
 [![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+Designed by Prateek Sarkar, freelance PCB designer · [Need a board like this? Get in touch](mailto:prateeksarkar07@gmail.com?subject=PCB%20design%20enquiry) · [More projects](https://github.com/Prateek-elec)
 
 </div>
